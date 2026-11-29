@@ -16,6 +16,7 @@ Currently combining C++, Python, and hardware design to build a custom robotic a
 ### Languages & Data
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
@@ -36,11 +37,11 @@ Currently combining C++, Python, and hardware design to build a custom robotic a
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-<h2 align="left">Currently learning</h2>
+<h2 align="left">Current Focus</h2>
 
-- **C++ (Advanced):** Pushing beyond the basics for better hardware integration and performance.
-- **Autodesk Fusion 360:** Translating ideas into structural models to build reliable mechanical assemblies.
-- **KiCad:** Moving from basic wiring to custom PCB design.
+- **Vesuvius Challenge (3D AI & Physics):** Building 3D volumetric segmentation pipelines in PyTorch to predict papyrus surfaces and normal vector fields from tomographic scans.
+- **Custom Robotic Arm:** Designing mechanical assemblies in Fusion 360, custom PCBs in KiCad, and real-time C++ control systems from scratch.
+- **Applied Math, Physics & CAD:** Mastering the theoretical and engineering foundations behind kinematics, 3D geometry, and deep learning architectures.
 
 <h2 align="left">Stats</h2>
 
