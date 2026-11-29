@@ -39,7 +39,7 @@ Currently combining C++, Python, and hardware design to build a custom robotic a
 
 <h2 align="left">Current Focus</h2>
 
-- **Vesuvius Challenge (3D AI & Physics):** Building 3D volumetric segmentation pipelines in PyTorch to predict papyrus surfaces and normal vector fields from tomographic scans.
+- **Vesuvius Challenge (3D AI & Physics):** Building PyTorch volumetric segmentation pipelines (3D U-Net, SegResNet) with topological constraints to predict papyrus surfaces and normal vector fields.
 - **Custom Robotic Arm:** Designing mechanical assemblies in Fusion 360, custom PCBs in KiCad, and real-time C++ control systems from scratch.
 - **Applied Math, Physics & CAD:** Mastering the theoretical and engineering foundations behind kinematics, 3D geometry, and deep learning architectures.
 
