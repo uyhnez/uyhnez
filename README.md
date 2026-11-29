@@ -4,8 +4,7 @@
 
 <h2 align="left">Pierre</h2>
 
-<p align="left">18 yo Data Science student focused on building tangible hardware and software systems. My philosophy is simple: build fast, break things, and iterate quickly.<br><br>
-Currently combining C++, Python, and hardware design to build a custom robotic arm from scratch. My next major milestone: mastering the complete R&D pipeline.</p>
+<p align="left">18 yo Data Science student spending my free time self-learning robotics, physics, and 3D computer vision. Focused on bridging mathematical foundations with tangible hardware and software systems built from scratch.</p>
 
 > *"Invention is the most important product of man's creative brain."*
 
